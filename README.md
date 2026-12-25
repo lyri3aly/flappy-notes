@@ -17,3 +17,9 @@ how to play:
 2. continue pressing/clicking and avoid bumping your character into the obstacles
 3. try to pass as many messages as possible!
 4. add your own message to customize the flappy bird game even further!
+
+![snapshot of the web page](image.png)
+this is a snapshot of the web page before the game starts, you must click, press space, or the up arrow in order to begin playing.
+
+my high score: 38
+try to beat this! 

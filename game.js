@@ -14,7 +14,7 @@ const gapSize = 165;
 const player = {
     x: 100,
     y: 250,
-    radius: 12,
+    radius: 17,
     velocity: 0
 };
 
@@ -24,7 +24,9 @@ let gameState = "start";
 let obstacles = [];
 
 let messages = [
-    "you are enough.",
+    "you are loved",
+    "merry christmas!",
+    "happy holidays"
 ];
 
 // obstacle creation
@@ -51,21 +53,19 @@ createObstacle(650);
 createObstacle(1000);
 createObstacle(1350);
 
-// drawing the charcter
+// update gingerbread man character!! yay
+const gingerbread = new Image();
+gingerbread.src = "gingerbread man.png";
+
+// drawing da man
 function drawPlayer() {
-
-    ctx.fillStyle = "black";
-
-    ctx.beginPath();
-    ctx.arc(
-        player.x,
-        player.y,
-        player.radius,
-        0,
-        Math.PI * 2
+    ctx.drawImage(
+        gingerbread,
+        player.x - 20,
+        player.y - 20,
+        60,
+        60
     );
-    ctx.fill();
-
 }
 
 // draw message obstacles
