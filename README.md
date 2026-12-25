@@ -5,9 +5,10 @@ flappy notes is a game inspired by flappy bird and the "decorate my tree" websit
 
 features:
 - arcade-like gameplay!
-- community messages (potentially)
+- community messages (potentially, ran out of time)
 - score tracking
 - simple somewhat christmas-themed design
+- a custom gingerbread man sprite!
 
 challenge: try to get a high score above 20!
 
@@ -15,4 +16,4 @@ how to play:
 1. press space, up arrow, or click on the game screen to start
 2. continue pressing/clicking and avoid bumping your character into the obstacles
 3. try to pass as many messages as possible!
-4. add your own message to show to everyone else!
+4. add your own message to customize the flappy bird game even further!

@@ -4,7 +4,7 @@ const ctx = canvas.getContext("2d");
 canvas.width = 600;
 canvas.height = 500;
 
-// settings
+// settings 
 const gravity = 0.3;
 const flapStrength = -6;
 const obstacleSpeed = 2.5;
@@ -37,7 +37,6 @@ function createObstacle(x) {
 
     const bottomMessage =
         messages[Math.floor(Math.random() * messages.length)];
-
     obstacles.push({
         x: x,
         gapY: gapY,
