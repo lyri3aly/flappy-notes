@@ -18,7 +18,7 @@ how to play:
 3. try to pass as many messages as possible!
 4. add your own message to customize the flappy bird game even further!
 
-![snapshot of the web page](image.png)
+<img width="991" height="1101" alt="image" src="https://github.com/user-attachments/assets/da9f6510-a39d-40da-930c-6129cffe034d" />
 this is a snapshot of the web page before the game starts, you must click, press space, or the up arrow in order to begin playing.
 
 my high score: 38
