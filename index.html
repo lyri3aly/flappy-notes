@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flappy notes (the game)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>flappy notes (the game)</h1>
+            <p>leave notes behind for others and play a flappy bird game with them</p>
+        </header>
+        <div class="info">
+            <span>SCORE: <span id="score">0</span></span>
+            <span>SPACE / CLICK TO FLY</span>
+        </div>
+        <canvas id="canvas"></canvas>
+        <div class="messages">
+            <input
+                type="text"
+                id="messageInput"
+                maxlength="45"
+                placeholder="leave a message..."
+            >
+            <button id="addmessage">SUBMIT</button>
+        </div>
+        <footer>
+            <p>add your own note!</p>
+        </footer>
+    </main>
+    <script src="game.js"></script>
+</body>
+</html>
