@@ -5,7 +5,7 @@
 }
 
 body {
-    background: #ffffff;
+    background: #ed9c9c;
     color: #111111;
     font-family: Georgia, 'Times New Roman', Times, serif;
     min-height: 100vh;
@@ -24,6 +24,7 @@ body {
 
 h1 {
     font-size: 36px;
+    color: rgb(60, 77, 58);
 }
 
 p {
@@ -42,7 +43,7 @@ p {
 canvas {
     display: block;
     width: 100%;
-    border: 2px solid black;
+    border: 2px solid rgb(62, 79, 60);
     cursor: pointer;
 }
 
@@ -58,6 +59,11 @@ input {
     padding: 12px;
     border: 1px solid black;
     font-size: 12px;
+    background-color:rgb(134, 160, 131);
+}
+
+input::placeholder {
+    color: black;
 }
 
 button {

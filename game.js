@@ -171,3 +171,129 @@ function checkCollision() {
         }
     });
 }
+
+function endGame() {
+    gameState = "gameover";
+}
+
+function resetGame() {
+    player.y = 250;
+    player.velocity = 0;
+
+    score = 0;
+
+    document.getElementById("score").textContent = score;
+
+    obstacles = [];
+
+    createObstacle(650);
+    createObstacle(1000);
+    createObstacle(1350);
+
+    gameState = "playing";
+}
+
+function flap() {
+    if (gameState === "start") {
+        gameState = "playing";
+    }
+
+    else if (gameState === "gameover") {
+        resetGame();
+    }
+
+    if (gameState === "playing") {
+        player.velocity = flapStrength;
+    }
+}
+
+document.addEventListener("keydown", function(event) {
+    if (
+        event.code === "Space" ||
+        event.code === "ArrowUp"
+    ) {
+        event.preventDefault();
+
+        if (!event.repeat) {
+            flap();
+        }
+    }
+});
+
+canvas.addEventListener("click", flap);
+
+canvas.addEventListener("touchstart", function(event) {
+    event.preventDefault();
+    flap();
+}, { passive: false });
+
+// game over messages
+function drawScreenText() {
+    if (gameState === "start") {
+        ctx.fillStyle = "black";
+        ctx.textAlign = "center";
+        ctx.font = "bold 20px monospace";
+        ctx.fillText(
+            "WORDS IN THE WAY",
+            300,
+            220
+        );
+        ctx.font = "13px monospace";
+        ctx.fillText(
+            "PRESS SPACE OR CLICK TO START",
+            300,
+            260
+        );
+    }
+
+    if (gameState === "gameover") {
+        ctx.fillStyle = "black";
+        ctx.textAlign = "center";
+        ctx.font = "bold 24px monospace";
+        ctx.fillText(
+            "GAME OVER",
+            300,
+            220
+        );
+        ctx.font = "14px monospace";
+        ctx.fillText(
+            "YOU PASSED " + score + " MESSAGES",
+            300,
+            255
+        );
+        ctx.fillText(
+            "CLICK OR PRESS SPACE TO RESTART",
+            300,
+            290
+        );
+    }
+}
+
+// main game loop
+function gameLoop() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    if (gameState === "playing") {
+        updatePlayer();
+        updateObstacles();
+        checkCollision();
+    }
+    drawObstacles();
+    drawPlayer();
+    drawScreenText();
+    requestAnimationFrame(gameLoop);
+}
+
+// message confirmation
+document.getElementById("addmessage").addEventListener("click", function() {
+    const input = document.getElementById("messageInput");
+    const message = input.value.trim();
+    if (message.length > 0) {
+        messages.push(message);
+        input.value = "";
+        alert("Your message has been added!");
+    }
+});
+
+// start game loop
+gameLoop();
