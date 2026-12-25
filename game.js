@@ -233,7 +233,7 @@ function drawScreenText() {
         ctx.textAlign = "center";
         ctx.font = "bold 20px monospace";
         ctx.fillText(
-            "WORDS IN THE WAY",
+            "FLAPPY NOTES :D",
             300,
             220
         );
